@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Shield, Users, Ticket, Download, BarChart3, ChevronRight, CheckCircle, Clock, AlertCircle, LogOut, Menu, X, Mail } from "lucide-react";
+import { Shield, Ticket, Download, BarChart3, ChevronRight, CheckCircle, Clock, AlertCircle, LogOut, Menu, X, Mail } from "lucide-react";
+import { monogramLogo } from "@/lib/logos";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Textarea } from "@/components/ui/textarea";
@@ -314,9 +315,14 @@ export default function Admin() {
     <div className="min-h-screen bg-gray-50 flex">
       <aside className={`fixed inset-y-0 left-0 z-50 w-64 bg-white border-r border-border flex flex-col transition-transform lg:translate-x-0 lg:static lg:inset-auto ${sidebarOpen ? "translate-x-0" : "-translate-x-full"}`}>
         <div className="p-5 border-b border-border flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 font-bold text-primary">
-            <Shield className="w-6 h-6 text-primary" />
-            <span className="text-sm">Excellence<span className="text-secondary">24x7</span></span>
+          <Link href="/" className="flex items-center gap-2">
+            <img
+              src={monogramLogo}
+              alt="Excellence24x7"
+              className="h-8 w-8 object-contain"
+              loading="eager"
+            />
+            <span className="text-sm font-semibold text-foreground">Admin<span className="text-secondary"> Panel</span></span>
           </Link>
           <button className="lg:hidden" onClick={() => setSidebarOpen(false)}><X className="w-5 h-5" /></button>
         </div>

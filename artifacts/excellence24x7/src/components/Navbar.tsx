@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Shield, ChevronDown } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/context/auth";
+import { horizontalLogo, iconLogo } from "@/lib/logos";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -21,9 +22,19 @@ export function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="flex items-center gap-2 font-bold text-xl text-primary">
-            <Shield className="w-7 h-7 text-primary" />
-            <span>Excellence<span className="text-secondary">24x7</span></span>
+          <Link href="/" className="flex items-center shrink-0">
+            <img
+              src={horizontalLogo}
+              alt="Excellence24x7"
+              className="hidden sm:block h-9 w-auto object-contain"
+              loading="eager"
+            />
+            <img
+              src={iconLogo}
+              alt="Excellence24x7"
+              className="block sm:hidden h-9 w-auto object-contain"
+              loading="eager"
+            />
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">
@@ -37,7 +48,7 @@ export function Navbar() {
                     : "text-foreground/70 hover:text-foreground hover:bg-muted"
                 }`}
               >
-                {label === "Support" && user ? "My Account" : label}
+                {label}
               </Link>
             ))}
           </nav>
@@ -82,7 +93,7 @@ export function Navbar() {
               className="block px-3 py-2 text-sm font-medium text-foreground/70 hover:text-foreground hover:bg-muted rounded-md"
               onClick={() => setMobileOpen(false)}
             >
-              {label === "Support" && user ? "My Account" : label}
+              {label}
             </Link>
           ))}
           <div className="pt-2 border-t border-border mt-2 space-y-2">

@@ -1,0 +1,117 @@
+Fix and improve the following issues in the Excellence24x7 website.
+
+==================================================
+1. FIX INTERNAL PAGE NAVIGATION SCROLL
+==================================================
+
+Problem:
+When navigating internally between pages/routes, the website does not automatically scroll back to the top.
+
+Required Fix:
+- Implement automatic scroll-to-top behavior on every route/page change.
+- Must work across the entire application.
+- Should feel smooth and natural.
+- Should support SPA/client-side routing properly.
+- Ensure this works on both desktop and mobile devices.
+
+Expected behavior:
+Whenever a user clicks internal navigation links:
+- the new page should load at scroll position top:0
+- browser should not preserve previous scroll position unexpectedly
+
+==================================================
+2. ADMIN ACCESS + DEFAULT ADMIN ACCOUNT
+==================================================
+
+Implement and clearly configure the admin authentication system.
+
+Requirements:
+- Admin panel accessible ONLY at:
+  /admin
+
+- Create a default super admin account.
+
+Environment variable support preferred:
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+
+If env variables are missing, auto-seed a secure default admin account during first startup.
+
+Requirements:
+- hashed passwords
+- secure sessions
+- protected admin routes
+- proper login form validation
+- rate limiting for login attempts
+
+Also:
+- Add a small developer/admin setup note in README or startup logs explaining:
+  - admin URL
+  - how to change credentials
+  - how admin seeding works
+
+==================================================
+3. LOGO INTEGRATION
+==================================================
+
+I will upload logo assets manually with dedicated filenames.
+
+Integrate all logo versions professionally throughout the website.
+
+Uploaded assets will include:
+- full horizontal logo
+- icon-only logo
+- monogram logo
+- favicon
+
+Requirements:
+- Detect and use uploaded assets automatically
+- Create centralized logo asset management/configuration
+- Ensure responsive rendering
+- Optimize image loading and sizing
+
+Use logos at appropriate locations:
+
+FULL HORIZONTAL LOGO:
+- navbar/header
+- footer
+- authentication pages
+- admin login page
+
+ICON-ONLY VERSION:
+- mobile navbar
+- compact UI sections
+- loading states if applicable
+
+MONOGRAM VERSION:
+- admin dashboard sidebar/header
+- user dashboard areas
+- compact branding placements
+
+FAVICON:
+- browser tab
+- metadata/favicon configuration
+- Apple touch icon support if possible
+
+Additional Requirements:
+- Proper retina/high-DPI support
+- Maintain aspect ratio
+- No stretched or blurry rendering
+- Smooth responsive scaling
+- Add dark/light safe rendering if necessary
+- Use optimized modern image handling
+
+==================================================
+FINAL EXPECTATION
+==================================================
+
+Implement all fixes cleanly and professionally without breaking existing functionality.
+
+Ensure:
+- responsive behavior
+- clean code architecture
+- reusable implementation
+- production-grade UX behavior
+- proper TypeScript typing if applicable
+- no console errors
+- no layout shifts

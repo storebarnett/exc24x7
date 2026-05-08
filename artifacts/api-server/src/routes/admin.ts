@@ -1,11 +1,22 @@
 import { Router, type IRouter } from "express";
 import bcrypt from "bcryptjs";
+import rateLimit from "express-rate-limit";
 import { eq, desc, count, sum } from "drizzle-orm";
 import { db, usersTable, ticketsTable, softwareToolsTable, contactsTable } from "@workspace/db";
 import { AdminLoginBody, UpdateAdminTicketBody, UpdateAdminTicketParams, CreateAdminDownloadBody, UpdateAdminDownloadParams, UpdateAdminDownloadBody, DeleteAdminDownloadParams } from "@workspace/api-zod";
+import { logger } from "../lib/logger";
 
 const ADMIN_EMAIL = process.env["ADMIN_EMAIL"] ?? "admin@excellence24x7.com";
 const ADMIN_PASSWORD = process.env["ADMIN_PASSWORD"] ?? "Admin@Excellence2024!";
+
+const adminLoginLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 10,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { error: "Too many login attempts. Please try again in 15 minutes." },
+  skip: () => process.env["NODE_ENV"] === "development",
+});
 
 const router: IRouter = Router();
 
@@ -17,7 +28,7 @@ function requireAdmin(req: any, res: any): boolean {
   return true;
 }
 
-router.post("/admin/login", async (req, res): Promise<void> => {
+router.post("/admin/login", adminLoginLimiter, async (req, res): Promise<void> => {
   const parsed = AdminLoginBody.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ error: parsed.error.message });

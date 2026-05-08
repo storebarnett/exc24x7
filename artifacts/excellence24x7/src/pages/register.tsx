@@ -2,12 +2,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Link, useLocation } from "wouter";
-import { Shield, CheckCircle } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useRegister, getGetMeQueryKey } from "@workspace/api-client-react";
 import { useQueryClient } from "@tanstack/react-query";
+import { horizontalLogo } from "@/lib/logos";
 
 const schema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -48,11 +49,15 @@ export default function Register() {
     <div className="min-h-screen bg-gradient-to-br from-primary via-primary/90 to-blue-900 flex items-center justify-center px-4 py-10">
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
-          <Link href="/" className="inline-flex items-center gap-2 font-bold text-2xl text-white mb-2">
-            <Shield className="w-8 h-8 text-secondary" />
-            <span>Excellence<span className="text-secondary">24x7</span></span>
+          <Link href="/" className="inline-block mb-3">
+            <img
+              src={horizontalLogo}
+              alt="Excellence24x7"
+              className="h-10 w-auto object-contain brightness-0 invert mx-auto"
+              loading="eager"
+            />
           </Link>
-          <p className="text-white/70 text-sm mt-1">Create your free account</p>
+          <p className="text-white/70 text-sm mt-2">Create your free account</p>
         </div>
 
         <div className="bg-white rounded-2xl p-8 shadow-2xl">

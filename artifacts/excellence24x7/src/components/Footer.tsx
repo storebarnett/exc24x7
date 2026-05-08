@@ -1,5 +1,6 @@
 import { Link } from "wouter";
-import { Shield, Phone, MapPin, Mail } from "lucide-react";
+import { Phone, MapPin } from "lucide-react";
+import { horizontalLogo } from "@/lib/logos";
 
 const legalLinks = [
   { href: "/terms", label: "Terms & Conditions" },
@@ -23,9 +24,13 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 font-bold text-xl text-white mb-4">
-              <Shield className="w-7 h-7 text-secondary" />
-              <span>Excellence<span className="text-secondary">24x7</span></span>
+            <Link href="/" className="inline-block mb-4">
+              <img
+                src={horizontalLogo}
+                alt="Excellence24x7"
+                className="h-10 w-auto object-contain brightness-0 invert"
+                loading="lazy"
+              />
             </Link>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
               Professional IT solutions for individuals and businesses. Trusted support, proven results.
@@ -69,7 +74,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Platforms Supported</h4>
+            <h4 className="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Platforms</h4>
             <ul className="space-y-2 text-sm text-white/60">
               <li>Windows 10 / 11</li>
               <li>macOS (Intel & Apple Silicon)</li>

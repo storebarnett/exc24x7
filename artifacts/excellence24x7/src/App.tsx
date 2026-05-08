@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/context/auth";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import Landing from "@/pages/landing";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
@@ -30,23 +31,26 @@ const queryClient = new QueryClient({
 
 function Router() {
   return (
-    <Switch>
-      <Route path="/" component={Landing} />
-      <Route path="/about" component={About} />
-      <Route path="/contact" component={Contact} />
-      <Route path="/partner" component={Partner} />
-      <Route path="/downloads" component={Downloads} />
-      <Route path="/support" component={Support} />
-      <Route path="/login" component={Login} />
-      <Route path="/register" component={Register} />
-      <Route path="/admin" component={Admin} />
-      <Route path="/terms" component={Terms} />
-      <Route path="/privacy" component={Privacy} />
-      <Route path="/license" component={License} />
-      <Route path="/refund" component={Refund} />
-      <Route path="/disclaimer" component={Disclaimer} />
-      <Route component={NotFound} />
-    </Switch>
+    <>
+      <ScrollToTop />
+      <Switch>
+        <Route path="/" component={Landing} />
+        <Route path="/about" component={About} />
+        <Route path="/contact" component={Contact} />
+        <Route path="/partner" component={Partner} />
+        <Route path="/downloads" component={Downloads} />
+        <Route path="/support" component={Support} />
+        <Route path="/login" component={Login} />
+        <Route path="/register" component={Register} />
+        <Route path="/admin" component={Admin} />
+        <Route path="/terms" component={Terms} />
+        <Route path="/privacy" component={Privacy} />
+        <Route path="/license" component={License} />
+        <Route path="/refund" component={Refund} />
+        <Route path="/disclaimer" component={Disclaimer} />
+        <Route component={NotFound} />
+      </Switch>
+    </>
   );
 }
 
