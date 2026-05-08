@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Excellence24x7"
+version = "1.0.0"
+id = "artifacts/excellence24x7"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25677
+
+[services.development]
+run = "pnpm --filter @workspace/excellence24x7 run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/excellence24x7", "run", "build" ]
+publicDir = "artifacts/excellence24x7/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25677"
+BASE_PATH = "/"

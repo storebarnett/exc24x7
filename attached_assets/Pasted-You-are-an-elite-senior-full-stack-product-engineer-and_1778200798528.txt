@@ -1,0 +1,401 @@
+You are an elite senior full-stack product engineer and UI/UX architect.
+
+Your task is to build a complete production-grade responsive website for a freelance IT solutions brand called "Excellence24x7".
+
+The website will be hosted entirely on Replit initially. You are responsible for choosing the best modern tech stack automatically inside Replit. Prioritize:
+- clean architecture
+- scalability
+- responsive UI
+- SEO optimization
+- accessibility
+- maintainability
+- performance
+- security
+- smooth animations
+- mobile-first design
+
+==================================================
+PROJECT OVERVIEW
+==================================================
+
+Brand Name:
+Excellence24x7
+
+Business Type:
+Independent freelance IT solutions provider.
+
+Business Model:
+Informational service website with downloadable tools/software and support ticket system.
+
+Country:
+United States
+
+Business Address:
+140 City Park Ave, Portsmouth, Virginia, 23701
+
+Phone:
+(757) 393-8481
+
+Language:
+English only
+
+No ecommerce.
+No payment gateway.
+No subscriptions.
+No checkout system.
+
+==================================================
+DESIGN DIRECTION
+==================================================
+
+Design inspiration:
+- Microsoft
+- AWS
+- DigitalOcean
+- Avast
+- iMyFone
+
+Reference Website:
+https://www.imyfone.com/
+
+Reference pages:
+- https://www.imyfone.com/company/
+- https://www.imyfone.com/company/contact-us/
+- https://www.imyfone.com/company/partner/
+- https://www.imyfone.com/company/terms-conditions-2018-05/
+- https://www.imyfone.com/company/license-agreement/
+- https://www.imyfone.com/support/refund-policy/
+- https://www.imyfone.com/company/privacy-policy-2018-05/
+- https://www.imyfone.com/company/disclaimer/
+
+IMPORTANT:
+Use these references only for:
+- page structure inspiration
+- content structure inspiration
+- legal page formatting inspiration
+- visual hierarchy inspiration
+
+DO NOT clone the website.
+DO NOT copy branding.
+DO NOT duplicate copyrighted assets.
+Generate original UI and styling.
+
+==================================================
+VISUAL STYLE
+==================================================
+
+Design language:
+- Microsoft-style utility
+- Apple-style clean
+- corporate/professional
+- modern polished UI
+
+Visual behavior:
+- smooth scrolling
+- polished transitions
+- subtle parallax
+- moderate modern animations
+- lightweight motion effects
+- fast performance prioritized over excessive animations
+
+Mode:
+- Light mode only
+
+Color direction:
+Use brand-inspired colors similar to:
+- Microsoft
+- AWS
+- DigitalOcean
+- Avast
+
+Primary palette should feel:
+- trustworthy
+- modern
+- technical
+- clean
+- security-focused
+
+Typography:
+Use modern clean fonts similar to:
+- Inter
+- Segoe UI
+- SF Pro
+- IBM Plex Sans
+
+==================================================
+CORE WEBSITE PAGES
+==================================================
+
+Build these pages completely:
+
+1. Landing Page
+2. About Us
+3. Contact Us
+4. Become Partner
+5. Terms & Conditions
+6. License Agreement
+7. Refund Policy
+8. Privacy Policy
+9. Disclaimer
+
+==================================================
+LANDING PAGE STRUCTURE
+==================================================
+
+Landing page must include:
+
+- Hero section
+- Main CTA focused on downloading tools/software
+- Services overview
+- Why choose us
+- Supported platforms section
+- Security/privacy focus
+- Business IT solutions section
+- Download center preview
+- Testimonials
+- FAQ
+- Contact CTA
+- Partner CTA
+- Footer with all legal pages
+
+Supported platforms:
+- Windows
+- macOS
+- Linux
+- Android
+- iPhone/iOS
+
+==================================================
+SERVICES OFFERED
+==================================================
+
+Include sections/content for:
+- malware/virus removal
+- OS repair
+- device optimization
+- remote tech support
+- business IT support
+- privacy/security tools
+- parental control setup
+
+Tone:
+Balanced between:
+- technical IT company
+- consumer-friendly support
+- professional consulting
+
+==================================================
+DOWNLOAD CENTER
+==================================================
+
+Create a professional software/tools section.
+
+Requirements:
+- operating-system-based filtering
+- downloadable tool cards
+- responsive grid layout
+- search/filter functionality
+- featured tools area
+
+Supported categories:
+- Windows
+- macOS
+- Linux
+- Android
+- iOS
+
+Download workflow:
+1. User clicks download
+2. Modal/form asks for email only
+3. No email verification required
+4. After email submission:
+   - either redirect to direct download
+   - OR redirect to external vendor page
+5. Support both workflows from admin panel
+
+Guests ARE allowed to download software/tools.
+
+==================================================
+SUPPORT TICKET SYSTEM
+==================================================
+
+Build a dashboard-style support ticket system.
+
+Requirements:
+- user registration
+- manual email/password signup only
+- NO Google auth
+- NO third-party OAuth
+
+Users must create an account before creating support tickets.
+
+Features:
+- create ticket
+- ticket categories
+- ticket status
+- ticket history
+- user dashboard
+- responsive UI
+
+Statuses:
+- Open
+- In Progress
+- Resolved
+
+==================================================
+ADMIN PANEL
+==================================================
+
+Create secure admin panel accessible ONLY at:
+/admin
+
+Requirements:
+- hidden from public navigation
+- single super admin only
+- secure login
+- hashed passwords
+- protected routes
+- session handling
+- rate limiting
+
+Admin capabilities:
+- manage software uploads
+- manage external download links
+- manage contact form submissions
+- manage support tickets
+- dashboard analytics metrics
+
+Analytics examples:
+- download count
+- ticket count
+- contact submissions
+- popular software/tools
+
+==================================================
+CONTENT STRATEGY
+==================================================
+
+Use professionally written original placeholder content.
+
+Do NOT use lorem ipsum.
+
+Generate:
+- realistic business copy
+- trust-focused messaging
+- security-oriented copy
+- technical but approachable wording
+
+For legal pages:
+Use the reference pages as structural guidance only.
+Rewrite all content uniquely for Excellence24x7.
+
+Position the business as:
+- independent IT solutions provider
+- freelance professional brand
+- not a large corporation
+
+==================================================
+CONTACT SYSTEM
+==================================================
+
+Create:
+- professional contact form
+- validation
+- database storage
+- admin visibility
+
+Include:
+- name
+- email
+- subject
+- message
+
+==================================================
+TECHNICAL EXPECTATIONS
+==================================================
+
+You choose the best stack automatically inside Replit.
+
+Recommended characteristics:
+- modern frontend framework
+- scalable backend
+- secure authentication
+- database integration
+- API architecture
+- responsive design system
+- reusable components
+
+IMPORTANT:
+Everything should work fully inside Replit environment.
+
+==================================================
+RESPONSIVENESS
+==================================================
+
+Website must be fully optimized for:
+- desktop
+- laptop
+- tablet
+- mobile devices
+
+Ensure:
+- smooth animations on mobile
+- fast loading
+- no layout shifts
+- touch-friendly UI
+
+==================================================
+SEO
+==================================================
+
+Implement:
+- meta tags
+- Open Graph tags
+- structured metadata
+- semantic HTML
+- sitemap
+- robots.txt
+- performance optimization
+
+==================================================
+ACCESSIBILITY
+==================================================
+
+Implement:
+- keyboard navigation
+- ARIA labels
+- accessible contrast
+- responsive font sizing
+- proper semantic structure
+
+==================================================
+PLACEHOLDERS
+==================================================
+
+Use placeholder:
+- logo
+- favicon
+- images
+
+But structure the project so assets can easily be replaced later.
+
+==================================================
+DELIVERABLE EXPECTATIONS
+==================================================
+
+Build:
+- complete frontend
+- complete backend
+- database schema
+- authentication system
+- admin panel
+- support ticket system
+- download system
+- responsive layouts
+- reusable components
+- production-ready architecture
+
+The final result should feel like a premium modern IT solutions platform with strong trust, security, and technical professionalism.
+
+Do not generate a demo-level prototype.
+Generate a near production-grade application.
